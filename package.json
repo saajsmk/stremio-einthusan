@@ -1,0 +1,27 @@
+{
+	"name": "stremio-einthusantv",
+	"version": "2.0.0",
+	"description": "EinthusanTV by Asaddon",
+	"scripts": {
+		"start": "node --max-old-space-size=512 server.js",
+		"dev": "nodemon server.js"
+	},
+	"dependencies": {
+		"axios": "latest",
+		"axios-cookiejar-support": "latest",
+		"cheerio": "latest",
+		"cors": "latest",
+		"dotenv": "latest",
+		"express": "latest",
+		"name-to-imdb": "latest",
+		"node-cache": "latest",
+		"node-html-parser": "latest",
+		"node-schedule": "latest",
+		"stremio-addon-sdk": "latest",
+		"m3u8-parser": "latest",
+		"tough-cookie": "latest"
+	},
+	"devDependencies": {
+		"nodemon": "latest"
+	}
+}
